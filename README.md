@@ -115,6 +115,10 @@ ciphertext, wrong recipient, replayed sequence, stale timestamp, and forged
 signature are all rejected. No server needed. The full node↔server integration
 test lives in the server repository (`test_e2e.py`).
 
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. I publish this code in the open so anyone can read, check and build on it. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
+
 ## License
 
 MIT — see `LICENSE`.
